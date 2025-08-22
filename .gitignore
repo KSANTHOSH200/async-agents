@@ -1,0 +1,5 @@
+packages/backend/async-agents-backend-example/.env
+.env
+node_modules/
+packages/shared/async-agents-core/dist/
+packages/backend/async-agents-backend-example/dist/

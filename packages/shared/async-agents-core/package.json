@@ -1,0 +1,34 @@
+{
+    "name": "async-agents-core",
+    "version": "0.0.9",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ggzy12345/async-agents.git"
+    },
+    "keywords": [
+        "async",
+        "agents",
+        "ai",
+        "LLM",
+        "typescript",
+        "concurrency",
+        "lightweight",
+        "testable",
+        "agents framework",
+        "flow-control"
+    ],
+    "main": "dist/src/index.js",
+    "types": "dist/src/index.d.ts",
+    "files": [
+        "dist/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "m2m": "node ./merge-to-md.mjs",
+        "build": "yarn m2m && tsc -p .",
+        "patch": "npm version patch",
+        "publish": "yarn build && npm publish"
+    }
+}
